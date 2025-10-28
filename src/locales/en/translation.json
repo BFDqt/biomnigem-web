@@ -1,0 +1,121 @@
+{
+  "app": {
+    "title": "BIOMNIGEM",
+    "subtitle": "Biology Intelligence Chat System"
+  },
+  "chat": {
+    "newChat": "New Chat",
+    "placeholder": "Type your message... Use <dna>ATCG</dna>, <protein>sequence</protein>, or <cell>description</cell> for bio blocks",
+    "send": "Send",
+    "sending": "Sending...",
+    "thinking": "Thinking...",
+    "error": "Error occurred",
+    "retry": "Retry",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "delete": "Delete",
+    "rename": "Rename",
+    "clear": "Clear Chat",
+    "export": "Export Chat"
+  },
+  "session": {
+    "title": "Chat Sessions",
+    "newSession": "New Session",
+    "renameSession": "Rename Session",
+    "deleteSession": "Delete Session",
+    "clearAll": "Clear All Sessions",
+    "defaultTitle": "New Chat {{number}}"
+  },
+  "bioBlock": {
+    "dna": "DNA Sequence",
+    "rna": "RNA Sequence",
+    "protein": "Protein Sequence", 
+    "cell": "Cell Component",
+    "copy": "Copy {{type}} sequence",
+    "copied": "{{type}} sequence copied!"
+  },
+  "thoughts": {
+    "title": "Reasoning",
+    "show": "Show Thoughts",
+    "hide": "Hide Thoughts",
+    "copy": "Copy Reasoning",
+    "empty": "No reasoning available"
+  },
+  "language": {
+    "switch": "Switch Language",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "accessibility": {
+    "menu": "Menu",
+    "close": "Close",
+    "expand": "Expand",
+    "collapse": "Collapse",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "errors": {
+    "network": "Network error. Please check your connection.",
+    "api": "API error. Please try again later.",
+    "unknown": "An unknown error occurred.",
+    "sessionNotFound": "Session not found.",
+    "invalidInput": "Invalid input format."
+  },
+  "shortcuts": {
+    "send": "Enter to send",
+    "newLine": "Shift+Enter for new line",
+    "newChat": "Ctrl+N for new chat",
+    "copy": "Ctrl+C to copy"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Send Feedback",
+    "type": "Feedback Type",
+    "typeBug": "Bug",
+    "typeFeature": "Feature",
+    "typeOther": "Other",
+    "rating": "Rating",
+    "stars": "stars",
+    "message": "Your Feedback",
+    "placeholder": "Please tell us what you think...",
+    "email": "Email",
+    "optional": "optional",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "cancel": "Cancel",
+    "success": "Thank You!",
+    "successMessage": "Your feedback has been received.",
+    "overallRating": "Overall Rating",
+    "reviews": "reviews",
+    "recentReviews": "Recent Reviews"
+  },
+  "ui": {
+    "sendMessage": "Send message",
+    "sendMessageHint": "Send message (Enter)",
+    "keyboardHint": "Press <kbd>Enter</kbd> to send, <kbd>Shift+Enter</kbd> for new line",
+    "stop": "Stop",
+    "ready": "Ready",
+    "messages": "messages",
+    "you": "You",
+    "assistantName": "BIOMNIGEM",
+    "closeSidebar": "Close sidebar",
+    "openSidebar": "Open sidebar",
+    "enterSessionTitle": "Enter session title",
+    "copyToClipboard": "Copy to clipboard",
+    "copiedToClipboard": "Copied!"
+  },
+  "welcome": {
+    "startConversation": "Start a conversation about biology, genetics, or molecular science.",
+    "useTags": "Use special tags like <code>&lt;dna&gt;ATCG&lt;/dna&gt;</code> for sequences.",
+    "noSessions": "No chat sessions yet",
+    "chatPrompt": "Start your conversation with BIOMNIGEM",
+    "chatPromptDetail": "Ask about biology, genetics, proteins, or cellular processes"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "daysAgo": "{{count}}d ago"
+  }
+}

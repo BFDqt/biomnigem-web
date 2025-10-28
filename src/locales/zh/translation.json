@@ -1,0 +1,121 @@
+{
+  "app": {
+    "title": "BIOMNIGEM",
+    "subtitle": "生物智能对话系统"
+  },
+  "chat": {
+    "newChat": "新建对话",
+    "placeholder": "输入您的消息... 使用 <dna>ATCG</dna>、<protein>序列</protein> 或 <cell>描述</cell> 创建生物块",
+    "send": "发送",
+    "sending": "发送中...",
+    "thinking": "思考中...",
+    "error": "发生错误",
+    "retry": "重试",
+    "copy": "复制",
+    "copied": "已复制！",
+    "delete": "删除",
+    "rename": "重命名",
+    "clear": "清空对话",
+    "export": "导出对话"
+  },
+  "session": {
+    "title": "对话会话",
+    "newSession": "新建会话",
+    "renameSession": "重命名会话",
+    "deleteSession": "删除会话",
+    "clearAll": "清空所有会话",
+    "defaultTitle": "新对话 {{number}}"
+  },
+  "bioBlock": {
+    "dna": "DNA序列",
+    "rna": "RNA序列",
+    "protein": "蛋白质序列",
+    "cell": "细胞组分",
+    "copy": "复制{{type}}序列",
+    "copied": "{{type}}序列已复制！"
+  },
+  "thoughts": {
+    "title": "推理过程",
+    "show": "显示思考",
+    "hide": "隐藏思考",
+    "copy": "复制推理",
+    "empty": "无推理内容"
+  },
+  "language": {
+    "switch": "切换语言",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "accessibility": {
+    "menu": "菜单",
+    "close": "关闭",
+    "expand": "展开",
+    "collapse": "折叠",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功"
+  },
+  "errors": {
+    "network": "网络错误，请检查您的连接。",
+    "api": "API错误，请稍后重试。",
+    "unknown": "发生未知错误。",
+    "sessionNotFound": "未找到会话。",
+    "invalidInput": "输入格式无效。"
+  },
+  "shortcuts": {
+    "send": "回车发送",
+    "newLine": "Shift+回车换行",
+    "newChat": "Ctrl+N新建对话",
+    "copy": "Ctrl+C复制"
+  },
+  "feedback": {
+    "button": "反馈",
+    "title": "发送反馈",
+    "type": "反馈类型",
+    "typeBug": "错误",
+    "typeFeature": "功能",
+    "typeOther": "其他",
+    "rating": "评分",
+    "stars": "星",
+    "message": "您的反馈",
+    "placeholder": "请告诉我们您的想法...",
+    "email": "邮箱",
+    "optional": "可选",
+    "submit": "提交",
+    "submitting": "提交中...",
+    "cancel": "取消",
+    "success": "感谢反馈！",
+    "successMessage": "我们已收到您的反馈。",
+    "overallRating": "总体评分",
+    "reviews": "条评价",
+    "recentReviews": "近期评价"
+  },
+  "ui": {
+    "sendMessage": "发送消息",
+    "sendMessageHint": "发送消息（回车）",
+    "keyboardHint": "按 <kbd>Enter</kbd> 发送，<kbd>Shift+Enter</kbd> 换行",
+    "stop": "停止",
+    "ready": "就绪",
+    "messages": "条消息",
+    "you": "你",
+    "assistantName": "BIOMNIGEM",
+    "closeSidebar": "关闭侧边栏",
+    "openSidebar": "打开侧边栏",
+    "enterSessionTitle": "输入会话标题",
+    "copyToClipboard": "复制到剪贴板",
+    "copiedToClipboard": "已复制！"
+  },
+  "welcome": {
+    "startConversation": "开始一场关于生物学、遗传学或分子科学的对话。",
+    "useTags": "使用特殊标签如 <code>&lt;dna&gt;ATCG&lt;/dna&gt;</code> 来标记序列。",
+    "noSessions": "暂无对话会话",
+    "chatPrompt": "开始与BIOMNIGEM对话",
+    "chatPromptDetail": "询问关于生物学、遗传学、蛋白质或细胞过程的问题"
+  },
+  "time": {
+    "justNow": "刚刚",
+    "minutesAgo": "{{count}}分钟前",
+    "hoursAgo": "{{count}}小时前",
+    "daysAgo": "{{count}}天前"
+  }
+}

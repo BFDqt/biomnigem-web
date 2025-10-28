@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-primary-700: #0369a1;
+  --color-primary-800: #075985;
+  --color-primary-900: #0c4a6e;
+
+  --color-bio-dna: #10b981;
+  --color-bio-rna: #3b82f6;
+  --color-bio-protein: #f59e0b;
+  --color-bio-cell: #8b5cf6;
+}
+
+
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-white text-gray-900;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .bio-block {
+    @apply inline-flex items-center px-2 py-1 rounded-md text-sm font-medium cursor-pointer select-none;
+    @apply transition-all duration-200 hover:shadow-sm;
+  }
+  
+  .bio-block-dna {
+    @apply bg-bio-dna/10 text-bio-dna border border-bio-dna/20;
+  }
+  
+  .bio-block-rna {
+    @apply bg-bio-rna/10 text-bio-rna border border-bio-rna/20;
+  }
+  
+  .bio-block-protein {
+    @apply bg-bio-protein/10 text-bio-protein border border-bio-protein/20;
+  }
+  
+  .bio-block-cell {
+    @apply bg-bio-cell/10 text-bio-cell border border-bio-cell/20;
+  }
+  
+  .message-bubble {
+    @apply max-w-[80%] rounded-lg px-4 py-2 mb-4;
+  }
+  
+  .message-user {
+    @apply bg-gray-100 text-gray-900 ml-auto;
+  }
+  
+  .message-assistant {
+    @apply bg-gray-100 text-gray-900 mr-auto;
+  }
+  
+  .thought-panel {
+    @apply mt-2 p-3 bg-gray-50 rounded-md border-l-4 border-gray-300;
+  }
+  
+  .streaming-cursor {
+    @apply inline-block w-2 h-5 bg-primary-500 animate-pulse;
+  }
+  
+  .chat-input-container [data-slate-editor] {
+    min-height: 60px;
+    display: flex;
+    align-items: flex-start;
+  }
+  
+  .chat-input-container [data-slate-placeholder] {
+    top: 1rem !important;
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
